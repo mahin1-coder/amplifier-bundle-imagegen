@@ -13,7 +13,12 @@ dev = [
   "amplifier-module-tool-image",
   "pytest>=8,<10",
   "pytest-asyncio>=0.24,<2",
+  "setuptools>=77",
 ]
+
+# The root carries metadata only. The tool has its own package in modules/tool-image.
+[tool.setuptools]
+packages = []
 
 [tool.uv]
 package = false
